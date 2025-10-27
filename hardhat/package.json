@@ -1,11 +1,9 @@
 {
-  "name": "@cfoai/hardhat",
-  "module": "index.ts",
+  "name": "hardhat",
+  "version": "1.0.0",
   "type": "module",
   "devDependencies": {
-    "@types/bun": "latest"
-  },
-  "peerDependencies": {
-    "typescript": "^5.0.0"
+    "@nomicfoundation/hardhat-ignition": "^3.0.3",
+    "hardhat": "^3.0.9"
   }
 }
