@@ -1,0 +1,17 @@
+{
+  "name": "cfoai",
+  "module": "index.ts",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "hardhat",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "bun@1.2.0"
+}
