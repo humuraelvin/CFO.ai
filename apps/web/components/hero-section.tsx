@@ -120,7 +120,7 @@ export default function HeroSection() {
                   speedSegment={0.3}
                   delay={0.5}
                   as="p"
-                  className="mx-auto mt-8 max-w-2xl text-balance text-lg"
+                  className="mx-auto mt-8 max-w-2xl text-balance text-[#878787] text-lg"
                 >
                   Your AI CFO that listens to your commands moves your crypto
                   instantly and optimizes your portfolio exactly how you want it
@@ -150,7 +150,7 @@ export default function HeroSection() {
                       className="rounded-xl px-5 text-base"
                     >
                       <Link href="#link">
-                        <span className="text-nowrap">Start Building</span>
+                        <span className="text-nowrap">Get started</span>
                       </Link>
                     </Button>
                   </div>
@@ -162,7 +162,7 @@ export default function HeroSection() {
                     className="h-10.5 rounded-xl px-5"
                   >
                     <Link href="#link">
-                      <span className="text-nowrap">Request a demo</span>
+                      <span className="text-nowrap">Learn More</span>
                     </Link>
                   </Button>
                 </AnimatedGroup>

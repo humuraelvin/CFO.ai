@@ -3,7 +3,7 @@ import HeroSection from "@/components/hero-section";
 
 export default function Home() {
   return (
-    <div className="w-full min-h-screen relative bg-[#F7F5F3] overflow-x-hidden flex flex-col justify-start items-center">
+    <div className="w-full min-h-screen relative overflow-x-hidden flex flex-col justify-start items-center">
       <div className="relative flex flex-col justify-start items-center w-full">
         <div className="lg:max-w-[1060px] lg:w-[1060px] px-4 sm:px-6 md:px-8 lg:px-0 relative flex flex-col justify-start items-start min-h-screen">
           {/* Left vertical line */}
