@@ -29,7 +29,7 @@ const transitionVariants = {
 export default function HeroSection() {
   return (
     <>
-      <main className="overflow-hidden font-sans w-full">
+      <main className="overflow-hidden font-albert w-full">
         <div
           aria-hidden
           className="absolute inset-0 isolate hidden opacity-65 contain-strict lg:block"
@@ -88,8 +88,8 @@ export default function HeroSection() {
                     href="#link"
                     className="hover:bg-background dark:hover:border-t-border bg-muted group mx-auto flex w-fit items-center gap-4 rounded-full border p-1 pl-4 shadow-md shadow-zinc-950/5 transition-colors duration-300 dark:border-t-white/5 dark:shadow-zinc-950"
                   >
-                    <span className="text-foreground text-sm">
-                      Get early access to exciting new updates
+                    <span className="text-foreground font-mono uppercase text-xs">
+                      WE ROLLED OUT EARLY ACCESS
                     </span>
                     <span className="dark:border-background block h-4 w-0.5 border-l bg-white dark:bg-zinc-700"></span>
 
@@ -110,7 +110,7 @@ export default function HeroSection() {
                   preset="fade-in-blur"
                   speedSegment={0.3}
                   as="h1"
-                  className="mx-auto mt-8 max-w-4xl text-balance text-5xl max-md:font-semibold md:text-7xl lg:mt-16 xl:text-[5.25rem]"
+                  className="mx-auto mt-8 max-w-4xl text-balance text-5xl font-selecta max-md:font-semibold md:text-7xl lg:mt-16 xl:text-[5.25rem]"
                 >
                   Talk to your money see it work for you
                 </TextEffect>
@@ -120,7 +120,7 @@ export default function HeroSection() {
                   speedSegment={0.3}
                   delay={0.5}
                   as="p"
-                  className="mx-auto mt-8 max-w-2xl text-balance text-[#878787] text-lg"
+                  className="mx-auto mt-8 max-w-2xl text-balance  text-[#878787] text-lg"
                 >
                   Your AI CFO that listens to your commands moves your crypto
                   instantly and optimizes your portfolio exactly how you want it
