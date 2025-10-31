@@ -29,7 +29,7 @@ const transitionVariants = {
 export default function HeroSection() {
   return (
     <>
-      <main className="overflow-hidden font-albert w-full">
+      <main className="overflow-hidden font-albert w-full tracking-tight">
         <div
           aria-hidden
           className="absolute inset-0 isolate hidden opacity-65 contain-strict lg:block"
@@ -110,7 +110,7 @@ export default function HeroSection() {
                   preset="fade-in-blur"
                   speedSegment={0.3}
                   as="h1"
-                  className="mx-auto mt-8 max-w-4xl text-balance text-5xl font-selecta max-md:font-semibold md:text-7xl lg:mt-16 xl:text-[5.25rem]"
+                  className="mx-auto mt-8 max-w-4xl text-balance text-5xl tracking-normal font-selecta max-md:font-semibold md:text-7xl lg:mt-16 xl:text-[5.25rem]"
                 >
                   Talk to your money see it work for you
                 </TextEffect>
@@ -120,7 +120,7 @@ export default function HeroSection() {
                   speedSegment={0.3}
                   delay={0.5}
                   as="p"
-                  className="mx-auto mt-8 max-w-2xl text-balance  text-[#878787] text-lg"
+                  className="mx-auto mt-8 max-w-2xl font-medium text-balance  text-[#444141] text-lg"
                 >
                   Your AI CFO that listens to your commands moves your crypto
                   instantly and optimizes your portfolio exactly how you want it
