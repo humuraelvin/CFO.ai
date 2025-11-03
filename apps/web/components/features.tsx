@@ -1,3 +1,5 @@
+import Image from 'next/image';
+
 export default function Features() {
   const features = [
     {
@@ -9,6 +11,17 @@ export default function Features() {
       title: "Onchain Smart Swaps & Staking",
       description:
         "Command your agent to swap tokens, stake funds, or optimize yields. It executes transactions automatically according to your rules, verified onchain.",
+      icon: (
+        <div className="absolute bottom-4 left-8 w-8 h-8 p-1.5 bg-white border border-[#DEE2DE] rounded-lg flex items-center justify-center">
+          <Image 
+            src="/uniswap.svg" 
+            alt="Uniswap" 
+            width={20} 
+            height={20} 
+            className="w-5 h-5"
+          />
+        </div>
+      )
     },
     {
       title: "Automated Bill & Payment Agent",
@@ -43,12 +56,13 @@ export default function Features() {
           {features.map((feature, index) => (
             <div
               key={index}
-              className="bg-white rounded-[16px] border border-[#DEE2DE] p-8 flex flex-col justify-between min-h-[195px]"
+              className="bg-white rounded-[16px] border border-[#DEE2DE] p-8 pb-16 flex flex-col justify-between min-h-[195px] relative"
             >
               <div>
                 <h2 className="text-[15px] font-medium mb-3 text-[#2C2C2C]" style={{ letterSpacing: '-0.15px' }}>{feature.title}</h2>
                 <p className="text-[13.9px] leading-[21px] font-medium text-[#646464]">{feature.description}</p>
               </div>
+              {feature.icon}
             </div>
           ))}
         </div>

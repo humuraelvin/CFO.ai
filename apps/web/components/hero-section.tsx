@@ -29,7 +29,7 @@ const transitionVariants = {
 export default function HeroSection() {
   return (
     <>
-      <main className="overflow-hidden font-albert w-full tracking-tight">
+      <main className="overflow-hidden font-albert w-full tracking-tight border-b border-[rgba(55,50,47,0.06)] pb-16">
         <div
           aria-hidden
           className="absolute inset-0 isolate hidden opacity-65 contain-strict lg:block"
