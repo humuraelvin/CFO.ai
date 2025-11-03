@@ -1,3 +1,4 @@
+import Features from "@/components/features";
 import { HeroHeader } from "@/components/header";
 import HeroSection from "@/components/hero-section";
 
@@ -16,6 +17,7 @@ export default function Home() {
           <div className="w-full flex flex-col justify-start items-start">
             <HeroHeader />
             <HeroSection />
+            <Features />
           </div>
         </div>
       </div>
