@@ -79,3 +79,5 @@ bun.lockb
 
 # npm
 package-lock.json
+# web/ demo app uses npm; keep its lockfile
+!web/package-lock.json
